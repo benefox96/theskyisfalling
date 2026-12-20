@@ -10,9 +10,9 @@ Open `index.html` in a browser to play. It's one self-contained file with no bui
 | --- | --- |
 | Arrows / A D | Run |
 | Z / Space | Jump (hold for higher; land on aliens to stomp) |
-| X | Fire the six-shooter |
-| C | Lasso (hold Up to throw high; it grabs hooks to swing over gaps) |
-| V | Throw dynamite |
+| Mouse click / X | Fire the six-shooter: click aims anywhere on screen, X fires straight ahead (tap to aim on touch screens) |
+| F | Lasso (hold Up to throw high; it grabs hooks to swing over gaps) |
+| G | Throw dynamite |
 | R | Reload |
 | P / M | Pause / sound |
 
